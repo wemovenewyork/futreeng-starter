@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{CLIENT_NAME}} — Pitch Mockup</title>
+<meta name="description" content="{{CLIENT_NAME}} — pitch mockup by FutreEng">
+
+<!-- ============================================================
+     FUTREENG STARTER — MOCKUP VARIANT
+     ============================================================
+     This is the pitch-mockup template. Single file, no build.
+
+     BEFORE YOU START BUILDING:
+     1. Open _shared/brand/BRAND_AUDIT.md and pick a visual direction.
+        Do NOT default to FutreEng dark/gold/cobalt unless it's
+        genuinely right for this client.
+     2. Replace the design tokens below with the brand audit choice.
+     3. Replace {{CLIENT_NAME}} and {{CLIENT_SLUG}} placeholders.
+     4. When client approves: port this to starter-app, do not
+        keep iterating in a single file.
+     ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- TODO: Replace with the font pairing chosen in BRAND_AUDIT.md -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     DESIGN TOKENS — Replace per BRAND_AUDIT.md
+     ============================================================
+     These are NOT the FutreEng defaults. They're neutral on
+     purpose so you have to make a deliberate choice.
+     ============================================================ */
+  :root {
+    /* Surfaces */
+    --bg: #ffffff;
+    --surface: #f7f7f8;
+    --border: #e5e5ea;
+
+    /* Ink */
+    --ink: #0a0a0a;
+    --ink-muted: #6b6b70;
+
+    /* Brand accent — pick something distinctive per client */
+    --accent: #000000;
+    --accent-contrast: #ffffff;
+
+    /* Type */
+    --font-display: 'Inter', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+
+    /* Layout */
+    --page-margin: clamp(1.5rem, 4vw, 4rem);
+    --max-width: 1280px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--page-margin);
+  }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem var(--page-margin);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .logo { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; letter-spacing: -0.02em; }
+  .nav-links { display: flex; gap: 2rem; }
+  .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.9rem; }
+  .nav-links a:hover { color: var(--accent); }
+
+  /* Hero */
+  .hero {
+    padding: clamp(4rem, 10vw, 8rem) var(--page-margin);
+    border-bottom: 1px solid var(--border);
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.5rem;
+    max-width: 18ch;
+  }
+  .hero p {
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    color: var(--ink-muted);
+    max-width: 60ch;
+    margin-bottom: 2.5rem;
+  }
+  .btn {
+    display: inline-block;
+    padding: 0.9rem 1.75rem;
+    background: var(--accent);
+    color: var(--accent-contrast);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+  .btn:hover { opacity: 0.85; }
+
+  /* Section scaffold */
+  section { padding: clamp(3rem, 6vw, 6rem) var(--page-margin); border-bottom: 1px solid var(--border); }
+  section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 2rem;
+    max-width: 24ch;
+  }
+
+  /* Footer */
+  footer {
+    padding: 2rem var(--page-margin);
+    text-align: center;
+    color: var(--ink-muted);
+    font-size: 0.85rem;
+  }
+  footer a { color: var(--ink-muted); }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">{{CLIENT_NAME}}</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <h1>Replace this with the hero headline.</h1>
+    <p>Replace this with the subhead. Two sentences max. Tell the visitor what this is and why it matters.</p>
+    <a href="#contact" class="btn">Primary CTA</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2>About</h2>
+    <p>Section scaffold. Replace with real content.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2>Services</h2>
+    <p>Section scaffold. Replace with real content.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Get in touch</h2>
+    <p>Section scaffold. Replace with real content.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; <span id="year"></span> {{CLIENT_NAME}}. Built by <a href="https://futreeng.com">FutreEng</a>.</p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

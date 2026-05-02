@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   DESIGN TOKENS — Replace per _shared/brand/BRAND_AUDIT.md
+   ============================================================
+   These are intentionally neutral. Pick a distinct visual
+   direction in the brand audit before customizing.
+   ============================================================ */
+@layer base {
+  :root {
+    --bg: 255 255 255;
+    --surface: 247 247 248;
+    --border: 229 229 234;
+    --ink: 10 10 10;
+    --ink-muted: 107 107 112;
+    --accent: 0 0 0;
+    --accent-contrast: 255 255 255;
+  }
+
+  .dark {
+    --bg: 10 10 10;
+    --surface: 22 22 26;
+    --border: 38 38 42;
+    --ink: 245 245 247;
+    --ink-muted: 156 156 161;
+    --accent: 255 255 255;
+    --accent-contrast: 10 10 10;
+  }
+
+  body {
+    font-family: var(--font-body, system-ui, sans-serif);
+  }
+}

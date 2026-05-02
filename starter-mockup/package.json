@@ -1,0 +1,12 @@
+{
+  "name": "{{CLIENT_SLUG}}-mockup",
+  "version": "0.1.0",
+  "description": "{{CLIENT_NAME}} pitch mockup by FutreEng",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "ship": "bash ../scripts/ship.sh"
+  },
+  "author": "FutreEng <hello@futreeng.com>",
+  "license": "UNLICENSED"
+}
