@@ -10,7 +10,7 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "preship": "npm run typecheck && npm run lint && npm run build",
-    "ship": "bash ../scripts/ship.sh"
+    "ship": "bash ./scripts/ship.sh"
   },
   "dependencies": {
     "next": "^15.0.0",

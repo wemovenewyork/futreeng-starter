@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "npx serve . -p 3000",
-    "ship": "bash ../scripts/ship.sh"
+    "ship": "bash ./scripts/ship.sh"
   },
   "author": "FutreEng <hello@futreeng.com>",
   "license": "UNLICENSED"
