@@ -45,6 +45,8 @@ echo "→ Replacing placeholders ({{CLIENT_NAME}}, {{CLIENT_SLUG}}, {{VARIANT}})
 find . -type f \( -name "*.md" -o -name "*.html" -o -name "*.json" -o -name "*.tsx" -o -name "*.ts" -o -name "*.css" \) \
   -not -path "./node_modules/*" \
   -not -path "./.git/*" \
+  -not -path "./_shared/*" \
+  -not -path "./scripts/*" \
   -exec sed -i.bak \
     -e "s/{{CLIENT_NAME}}/$CLIENT_NAME/g" \
     -e "s/{{CLIENT_SLUG}}/$CLIENT_SLUG/g" \
